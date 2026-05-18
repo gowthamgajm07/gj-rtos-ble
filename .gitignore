@@ -1,0 +1,6 @@
+# Ignore Zephyr build and generated files for ble_adv_msg
+ble_adv_msg/build/
+ble_adv_msg/build/**
+ble_adv_msg/.vscode/
+ble_adv_msg/.vscode/**
+
